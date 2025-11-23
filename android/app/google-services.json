@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "829528642890",
+    "project_id": "chatgoapp",
+    "storage_bucket": "chatgoapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829528642890:android:940b8beddc3c26ada45db3",
+        "android_client_info": {
+          "package_name": "com.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvYfaL30vnDzoCHw0ezEbh_8WMMW1XYZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
